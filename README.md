@@ -192,6 +192,9 @@ In AnythingLLM:
 2. „Add Documents“
 3. PDFs/TXT/MD Dateien auswählen
 
+### AnythingLLM – Workspace & Dokumentbibliothek
+![AnythingLLM – Dokumentbibliothek](Lokale-Bibliothek.png)
+
 Wenn das Dokument nicht erkannt wird, dann ist das Format nicht unterstützt.
 Lösung: Datei als PDF oder TXT speichern.
 
@@ -226,6 +229,11 @@ http://127.0.0.1:1234/v1
 lmstudio
 ```
 6. Speichern
+
+
+### AnythingLLM – LLM Provider Einstellungen (LM Studio)
+![AnythingLLM – Workspace & Dokumentverwaltung](LLM-Provider.png)
+
 Wenn Provider nicht angezeigt wird, dann sind Advanced Settings zugeklappt.
 Lösung: „Show Advanced Settings“ öffnen.
 
@@ -238,6 +246,9 @@ Test: Welche Dokumente kenne ich?
 ```
 
 Wenn Dolphin 3 antwortet, dann funktioniert:
+
+### Erfolgreiche Dokumentanalyse (RAG) mit Dolphin 3
+![AnythingLLM – LLM Provider Einstellungen (LM Studio)](Funktionsnachweis-(RAG‑Antwort).png)
 
 LM Studio API
 AnythingLLM Workspace

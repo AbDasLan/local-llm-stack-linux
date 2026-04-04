@@ -247,6 +247,9 @@ Test: Welche Dokumente kenne ich?
 
 Wenn Dolphin 3 antwortet, dann funktioniert:
 
+### Beispiel eines hochgeladenen Dokuments
+![Beispiel eines hochgeladenen Dokuments](Hochgeladenes-Dokument.png)
+
 ### Erfolgreiche Dokumentanalyse (RAG) mit Dolphin 3
 ![AnythingLLM – LLM Provider Einstellungen (LM Studio)](Funktionsnachweis-(RAG‑Antwort).png)
 

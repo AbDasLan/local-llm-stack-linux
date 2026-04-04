@@ -119,6 +119,9 @@ Browse auswählen
 „Dolphin‑3‑Llama‑8B“ auswählen
 Load Model klicken
 
+### LM Studio – geladenes Dolphin‑3‑Modell
+![LM Studio – Dolphin 3 geladen](images/API-Server.png)
+
 Wenn an dieser Stelle kein Modell angezeigt wird, dann ist die Modellliste nicht aktualisiert.
 Lösung: LM Studio neu starten oder eine kurze Internetverbindung aktivieren.
 

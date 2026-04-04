@@ -31,13 +31,13 @@ Alles funktioniert ohne Cloud, ohne Web‑UI und ohne Terminal im täglichen Bet
 ```bash
 chmod +x LM-Studio-0.4.9-1-x64.AppImage
 ```
-Wenn an dieser Stelle ein Problem auftritt, dann fehlen normalerweise Ausführungsrechte oder der Dateiname stimmt nicht exakt.
+Wenn an dieser Stelle ein Problem auftritt, dann fehlen normalerweise Ausführungsrechte oder der Dateiname stimmt nicht exakt. <br>
 Lösung: Prüfen, ob die Datei im aktuellen Ordner liegt und der Name exakt übereinstimmt.
 
 # 4. AppImage starten
 
-Wenn das AppImage erfolgreich startet, kann mit dem nächsten Schritt fortgefahren werden.
-Wenn an dieser Stelle die Fehlermeldung „AppImages require FUSE to run“ erscheint, dann ist FUSE2 nicht installiert.
+Wenn das AppImage erfolgreich startet, kann mit dem nächsten Schritt fortgefahren werden.<br>
+Wenn an dieser Stelle die Fehlermeldung „AppImages require FUSE to run“ erscheint, dann ist FUSE2 nicht installiert.<br>
 Lösung:
 ```bash
 sudo apt install libfuse2
@@ -45,8 +45,8 @@ sudo apt install libfuse2
 
 # 5. AppImage erneut starten
 
-Nach Installation von FUSE sollte das AppImage erneut gestartet werden.
-Wenn an dieser Stelle der Fehler „The SUID sandbox helper binary was found, but is not configured correctly“ erscheint, dann funktioniert die Chrome‑Sandbox nicht korrekt.
+Nach Installation von FUSE sollte das AppImage erneut gestartet werden.<br>
+Wenn an dieser Stelle der Fehler „The SUID sandbox helper binary was found, but is not configured correctly“ erscheint, dann funktioniert die Chrome‑Sandbox nicht korrekt.<br>
 Lösung:
 ```bash
 ./LM-Studio-0.4.9-1-x64.AppImage --no-sandbox
@@ -69,7 +69,7 @@ Damit LM Studio einfach mit dem Befehl lmstudio gestartet werden kann, wird ein 
 echo 'alias lmstudio="$HOME/.local/bin/LM-Studio.AppImage --no-sandbox"' >> ~/.bashrc
 source ~/.bashrc
 ```
-Wenn an dieser Stelle der Alias nicht funktioniert, dann wurde die Bash‑Konfiguration nicht neu geladen.
+Wenn an dieser Stelle der Alias nicht funktioniert, dann wurde die Bash‑Konfiguration nicht neu geladen.<br>
 Lösung: Terminal schließen und erneut öffnen.
 
 # 8. Icon installieren
@@ -78,7 +78,7 @@ Damit LM Studio visuell im Startmenü angezeigt wird, muss ein Icon im Icons‑O
 ```bash
 wget -O ~/.local/share/icons/lmstudio.png "https://static.cdnlogo.com/logos/l/68/lm-studio.svg"
 ```
-Wenn an dieser Stelle ein Problem auftritt, dann konnte das Icon nicht heruntergeladen werden.
+Wenn an dieser Stelle ein Problem auftritt, dann konnte das Icon nicht heruntergeladen werden.<br>
 Lösung: Internetverbindung prüfen und erneut ausführen.
 
 # 9. Desktop‑Eintrag erstellen
@@ -104,12 +104,12 @@ Aktivieren:
 chmod +x ~/.local/share/applications/lmstudio.desktop
 update-desktop-database ~/.local/share/applications/
 ```
-Wenn an dieser Stelle LM Studio nicht im Menü erscheint, dann muss der Desktop‑Cache neu geladen werden.
+Wenn an dieser Stelle LM Studio nicht im Menü erscheint, dann muss der Desktop‑Cache neu geladen werden.<br>
 Lösung: Abmelden oder System neu starten.
 
 # 10. Dolphin 3 in LM Studio verwenden
 
-LM Studio verfügt über einen integrierten Model‑Browser. Dolphin 3 muss nicht extern importiert werden.
+LM Studio verfügt über einen integrierten Model‑Browser. Dolphin 3 muss nicht extern importiert werden.<br>
 Vorgehen:
 
 LM Studio starten
@@ -122,7 +122,7 @@ Load Model klicken
 ### LM Studio – geladenes Dolphin‑3‑Modell
 ![LM Studio – Dolphin 3 geladen](API-Server.png)
 
-Wenn an dieser Stelle kein Modell angezeigt wird, dann ist die Modellliste nicht aktualisiert.
+Wenn an dieser Stelle kein Modell angezeigt wird, dann ist die Modellliste nicht aktualisiert.<br>
 Lösung: LM Studio neu starten oder eine kurze Internetverbindung aktivieren.
 
 # 11. AnythingLLM als lokale Knowledge Base einrichten
@@ -142,7 +142,7 @@ Vorgehen (vereinfacht):
 5. LM Studio muss dafür unter „Settings → API Server“ aktiviert sein  
 6. AnythingLLM verwendet dann Dolphin 3 über die lokale API für Antworten
 
-Wenn an dieser Stelle ein Problem auftritt, dann ist in LM Studio der API‑Server nicht aktiviert oder AnythingLLM findet keinen lokalen Endpoint.  
+Wenn an dieser Stelle ein Problem auftritt, dann ist in LM Studio der API‑Server nicht aktiviert oder AnythingLLM findet keinen lokalen Endpoint. <br>
 Lösung:  
 In LM Studio unter „Settings → API
 
@@ -157,10 +157,10 @@ chmod +x installer.sh
 ./installer.sh
 ```
 
-Wenn ein Fehler auftritt, dann war der alte Download-Link falsch.
-Lösung: Den offiziellen Installer benutzen.
+Wenn ein Fehler auftritt, dann war der alte Download-Link falsch.<br>
+Lösung: Den offiziellen Installer benutzen.<br>
 Während der Installation erscheint:
-„Do you want to auto-create an AppArmor profile?“
+„Do you want to auto-create an AppArmor profile?“<br>
 Antwort: y
 (sonst startet AnythingLLM nicht korrekt)
 
@@ -169,7 +169,7 @@ Antwort: y
 ```bash
 ./AnythingLLMDesktop.AppImage
 ```
-Wenn die App nicht startet, dann ist keine AppArmor-Regel erstellt.
+Wenn die App nicht startet, dann ist keine AppArmor-Regel erstellt.<br>
 Lösung: Installer erneut ausführen.
 
 ### Workspace (Knowledge‑Base) erstellen
@@ -181,7 +181,7 @@ In AnythingLLM:
 3. Namen eingeben
 3. Workspace öffnen
 
-Wenn ein Fehler auftritt, dann fehlen Schreibrechte im Config‑Ordner.
+Wenn ein Fehler auftritt, dann fehlen Schreibrechte im Config‑Ordner.<br>
 Lösung: AnythingLLM nicht als root starten.
 
 ### Dokumente in den Workspace laden
@@ -195,7 +195,7 @@ In AnythingLLM:
 ### AnythingLLM – Workspace & Dokumentbibliothek
 ![AnythingLLM – Dokumentbibliothek](Lokale-Bibliothek.png)
 
-Wenn das Dokument nicht erkannt wird, dann ist das Format nicht unterstützt.
+Wenn das Dokument nicht erkannt wird, dann ist das Format nicht unterstützt.<br>
 Lösung: Datei als PDF oder TXT speichern.
 
 ### LM Studio API‑Server starten
@@ -210,7 +210,7 @@ URL merken:
 ```bash
 http://127.0.0.1:1234/v1
 ```
-Wenn kein Server startet, dann fehlt ein Modell.
+Wenn kein Server startet, dann fehlt ein Modell.<br>
 Lösung: Dolphin‑3 laden.
 
 ### AnythingLLM mit LM Studio verbinden
@@ -234,7 +234,7 @@ lmstudio
 ### AnythingLLM – LLM Provider Einstellungen (LM Studio)
 ![AnythingLLM – Workspace & Dokumentverwaltung](LLM-Provider.png)
 
-Wenn Provider nicht angezeigt wird, dann sind Advanced Settings zugeklappt.
+Wenn Provider nicht angezeigt wird, dann sind Advanced Settings zugeklappt.<br>
 Lösung: „Show Advanced Settings“ öffnen.
 
 ### Verbindung testen
@@ -264,7 +264,7 @@ Nach der Einrichtung lässt sich LM Studio mit dem Alias schnell starten.
 ```bash
 lmstudio
 ```
-Wenn an dieser Stelle der Befehl nicht funktioniert, dann wurde die Bash‑Konfiguration nicht korrekt geladen.
+Wenn an dieser Stelle der Befehl nicht funktioniert, dann wurde die Bash‑Konfiguration nicht korrekt geladen.<br>
 Lösung:
 ```bash
 source ~/.bashrc
